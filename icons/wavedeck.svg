@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">WaveDeck</title>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#ff744a"/>
+  <path d="M13 23a5 5 0 0 1 5-5h10l5 5h13a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H18a5 5 0 0 1-5-5Z" fill="#251e1b"/>
+  <path d="M20 35h5l4-7 6 13 4-6h6" fill="none" stroke="#ffb388" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

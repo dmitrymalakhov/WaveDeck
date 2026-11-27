@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WaveDeck</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="heading">
+      <img src="icons/wavedeck.svg" width="44" height="44" alt="">
+      <div class="brand">
+        <h1>WaveDeck</h1>
+        <p>Запись звука вкладки</p>
+      </div>
+      <span class="format">MP3</span>
+    </header>
+
+    <section class="display" aria-label="Состояние записи">
+      <div class="state" role="status">
+        <span class="state-dot" aria-hidden="true"></span>
+        <span id="state">Проверяем состояние</span>
+      </div>
+      <span id="timer" class="timer" role="timer" aria-label="Время записи">00:00</span>
+      <div id="waveform" class="waveform" aria-hidden="true"></div>
+      <div id="spectrum" class="spectrum" aria-hidden="true" hidden></div>
+      <div id="input-meter" class="input-meter" hidden>
+        <span id="signal-status" role="status">Пока нет звука</span>
+        <meter id="signal-meter" min="0" max="1" value="0" aria-label="Уровень записываемого звука"></meter>
+      </div>
+    </section>
+
+    <div class="source">
+      <span class="tab-icon" aria-hidden="true"></span>
+      <p id="tab-title">Текущая вкладка</p>
+    </div>
+
+    <div class="controls">
+      <button id="primary" class="transport" type="button" aria-disabled="true">
+        <span class="transport-disc" aria-hidden="true"><span class="transport-icon"></span></span>
+        <span id="button-label">Начать запись</span>
+      </button>
+      <button id="show-file" class="secondary" type="button" hidden>Показать файл</button>
+    </div>
+
+    <p id="hint" class="hint">Включите звук в нужной вкладке.</p>
+    <p id="error" class="error" role="alert" hidden></p>
+  </main>
+</body>
+</html>

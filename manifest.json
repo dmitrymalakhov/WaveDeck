@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "WaveDeck — запись звука вкладки",
+  "description": "Записывайте звук текущей вкладки и сохраняйте его в MP3.",
+  "version": "1.3.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "tabCapture", "offscreen", "downloads"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "WaveDeck — запись звука вкладки",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "24": "icons/24.png", "32": "icons/32.png" }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
