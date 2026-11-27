@@ -2,6 +2,10 @@
 
 Расширение для Google Chrome 116 и новее. Записывает звук одной вкладки в стерео MP3 с битрейтом 192 кбит/с. Обработка происходит на компьютере, без подключения к внешнему сервису.
 
+[![Скачать WaveDeck](docs/download-wavedeck.svg)](https://github.com/dmitrymalakhov/WaveDeck/releases/download/v1.3.0/WaveDeck-1.3.0.zip)
+
+![Окно WaveDeck во время записи со звуковым эквалайзером и шкалой уровня](docs/wavedeck-recording.png)
+
 ## Установка
 
 1. Распакуйте архив. Внутри будет папка `tab-audio-mp3`.

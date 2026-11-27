@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="46" viewBox="0 0 210 46" xml:lang="ru">
+  <title>Скачать WaveDeck</title>
+  <rect x="0.5" y="0.5" width="209" height="45" rx="9" fill="#ff744a" stroke="#9e3219"/>
+  <path d="M29 14v13m-5-5 5 5 5-5M20 27v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4" fill="none" stroke="#251e1b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="29" fill="#251e1b" font-family="system-ui, Arial, sans-serif" font-size="16" font-weight="700">Скачать WaveDeck</text>
+</svg>
